@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Exam Form</h2>
+    <form >
+        <fieldset>
+        <legend>Personal Details</legend>
+        Name : <input type="text">
+        <br><br>
+        DOB : <input type="date" name="dob" id="dob">
+        <br><br>
+        Gender : 
+        Male<input type="radio" name="gender" id="g1">
+        Female <input type="radio" name="gender" id="g2">
+        <br><br>
+        Address : <input type="text">
+        <br><br>
+    </fieldset>
+    <fieldset>
+        <legend>
+            Documents
+        </legend>
+        Aadhar card : <input type="file" name="Aadhar" id="ad">
+        <br><br>
+        10th Marksheet : <input type="file" name="10m" id="10m">
+        <br><br>
+        12th Marksheet : <input type="file" name="12m" id="12m">
+        <br><br>
+        Caste Certificate : <input type="file" name="CC" id="cc">
+        <br><br>
+    </fieldset>
+    <fieldset>
+        <legend>Other Details</legend>
+        Select nearest center
+        <select name="ns" id="ns">
+            <option value="ns1">Delhi</option>
+            <option value="ns2">Jaipur</option>
+            <option value="ns3">UP</option>
+            <option value="ns3">MP</option>
+            <option value="ns4">West Bengal</option>
+            <option value="ns5">Kerla</option>
+        </select>
+    </fieldset>
+
+    </form>
+   <center> <button type="submit">Submit</button></center>
+</body>
+</html>

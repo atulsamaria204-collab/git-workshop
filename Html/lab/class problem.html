@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>document</title>
+</head>
+<body>
+
+<form onsubmit="Submitform(event)">
+    Name: <input type="text" id="i1"><br><br>
+    Roll: <input type="number" id="i2"><br><br>
+    Email: <input type="email" id="ie"><br><br>
+
+    Gender:
+    <input type="radio" name="Gender" value="Male"> Male
+    <input type="radio" name="Gender" value="Female"> Female
+    <br><br>
+
+    Course:
+    <select id="ic">
+        <option>BTech</option>
+        <option>MTech</option>
+        <option>MCA</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+<h2>Student Details</h2>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Roll</th>
+        <th>Email</th>
+        <th>Gender</th>
+        <th>Course</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td id="tname"></td>
+        <td id="tRoll"></td>
+        <td id="temail"></td>
+        <td id="tgender"></td>
+        <td id="tcourse"></td>
+        <td id="tage"></td>
+    </tr>
+</table>
+
+<script>
+function Submitform(event) {
+    event.preventDefault();
+
+    let confirm_Submit = confirm("Do you want to submit?");
+    if (!confirm_Submit) {
+        alert("Form Cancelled");
+        return;
+    }
+
+    let age = prompt("Enter your age:");
+    if (age === null || age.trim() === "") {
+        alert("Age is required");
+        return;
+    }
+
+    let Name = document.getElementById("i1").value;
+    let Roll = document.getElementById("i2").value;
+    let Email = document.getElementById("ie").value;
+    let Gender = document.querySelector('input[name="Gender"]:checked')?.value;
+    let Course = document.getElementById("ic").value;
+
+    if (!Gender) {
+        alert("Please select gender");
+        return;
+    }
+
+    document.getElementById("tname").innerHTML = Name;
+    document.getElementById("tRoll").innerHTML = Roll;
+    document.getElementById("temail").innerHTML = Email;
+    document.getElementById("tgender").innerHTML = Gender;
+    document.getElementById("tcourse").innerHTML = Course;
+    document.getElementById("tage").innerHTML = age;
+
+    alert("Registration Successful");
+}
+</script>
+
+</body>
+</html>
